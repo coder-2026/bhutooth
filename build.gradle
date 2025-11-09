@@ -1,0 +1,66 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://jitpack.io' }
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:7.0.4'
+        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:1.6.10'
+        
+        // NOTE: Do not place your application dependencies here; they belong
+        // in the individual module build.gradle files
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://jitpack.io' }
+        maven { url 'https://maven.google.com' }
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}
+
+// This block encapsulates custom properties and makes them available to all
+// modules in the project.
+ext {
+    // The following are only a few examples of the types of properties you can define.
+    compileSdkVersion = 33
+    buildToolsVersion = "30.0.3"
+    minSdkVersion = 21
+    targetSdkVersion = 33
+    
+    // App dependencies
+    appcompatVersion = '1.6.1'
+    materialVersion = '1.9.0'
+    constraintLayoutVersion = '2.1.4'
+    junitVersion = '4.13.2'
+    testExtJunitVersion = '1.1.5'
+    espressoVersion = '3.5.1'
+    
+    // Kotlin
+    kotlinVersion = '1.6.10'
+    coroutinesVersion = '1.6.4'
+    
+    // Bluetooth
+    blessedAndroidVersion = '2.4.6'
+    
+    // Audio
+    ffmpegVersion = '4.4.LTS'
+    
+    // Permissions
+    dexterVersion = '6.2.3'
+    permissionsDispatcherVersion = '4.9.2'
+    
+    // Navigation
+    navigationVersion = '2.5.3'
+    
+    // Lifecycle
+    lifecycleVersion = '2.6.1'
+}
